@@ -58,6 +58,8 @@ export const deckMeta = [
   {
     key: "pantheon",
     label: "Pantheon",
+    code: "PTH",
+    stamp: "FIELD / ORIGIN",
     getTitle: (card) => card.name,
     getSubtitle: (card) => card.region,
     getBody: (card) => card.shortNote,
@@ -65,6 +67,8 @@ export const deckMeta = [
   {
     key: "figure",
     label: "Figure",
+    code: "FIG",
+    stamp: "ORIGIN / FILE",
     getTitle: (card) => card.name,
     getSubtitle: (card) => card.trueOrigin,
     getBody: (card) => card.blurb,
@@ -72,6 +76,8 @@ export const deckMeta = [
   {
     key: "period",
     label: "Period",
+    code: "PRD",
+    stamp: "ERA / RANGE",
     getTitle: (card) => card.name,
     getSubtitle: (card) => card.era,
     getBody: (card) => card.blurb,
@@ -79,6 +85,8 @@ export const deckMeta = [
   {
     key: "style",
     label: "Style",
+    code: "STY",
+    stamp: "FORM / NOTE",
     getTitle: (card) => card.name,
     getSubtitle: () => "Visual language",
     getBody: (card) => card.blurb,

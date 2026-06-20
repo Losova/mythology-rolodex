@@ -153,7 +153,16 @@ export default function App() {
 
   return (
     <main className="app-shell">
+      <aside className="bureau-rail" aria-hidden="true">
+        <span>Myth Index Bureau</span>
+        <code>REF. MR-042</code>
+      </aside>
+
       <header className="app-header">
+        <div className="folio-mark" aria-hidden="true">
+          <span>No.</span>
+          <strong>042</strong>
+        </div>
         <div className="title-block">
           <h1>Mythology Rolodex</h1>
         </div>
@@ -205,7 +214,7 @@ export default function App() {
         </div>
       </header>
 
-      <OracleStage cards={cards} drawIndex={drawIndex} />
+      <OracleStage cards={cards} drawIndex={drawIndex} onShuffle={handleShuffle} />
       <Reading cards={cards} />
 
       <footer className="deck-count" aria-label="Deck size summary">
