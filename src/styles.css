@@ -629,12 +629,12 @@ a {
   position: relative;
   z-index: 3;
   display: grid;
-  width: 110px;
+  width: 86px;
   aspect-ratio: 1;
   place-items: center;
   align-content: center;
-  gap: 3px;
-  border: 12px solid var(--copper);
+  gap: 2px;
+  border: 8px solid var(--copper);
   border-radius: 50%;
   background: #181a1f;
   box-shadow:
@@ -643,7 +643,7 @@ a {
   color: var(--paper);
   cursor: pointer;
   font-family: var(--font-serif);
-  font-size: 0.8rem;
+  font-size: 0.68rem;
   letter-spacing: 0;
   text-transform: uppercase;
   transition:
@@ -660,28 +660,33 @@ a {
 
 .wheel-word {
   position: absolute;
+  z-index: 2;
   color: var(--paper-muted);
   font-family: var(--font-display);
-  font-size: 0.68rem;
+  font-size: 0.5rem;
   font-weight: 800;
+  line-height: 1;
   letter-spacing: 0;
+  pointer-events: none;
   text-transform: uppercase;
 }
 
 .wheel-word-top {
-  top: -20px;
+  top: 7px;
 }
 
 .wheel-word-right {
-  right: -38px;
+  right: 5px;
+  transform: rotate(90deg);
 }
 
 .wheel-word-bottom {
-  bottom: -20px;
+  bottom: 7px;
 }
 
 .wheel-word-left {
-  left: -30px;
+  left: 7px;
+  transform: rotate(-90deg);
 }
 
 .prompt-block {
@@ -1177,8 +1182,10 @@ a {
     transform: translate(-50%, -50%) rotate(var(--tick-angle)) translateY(-77px);
   }
 
-  .wheel-word-right {
-    right: -32px;
+  .turn-dial {
+    width: 76px;
+    border-width: 7px;
+    font-size: 0.62rem;
   }
 
   .deck-card {
