@@ -1,0 +1,212 @@
+[
+  {
+    "id": "bronze-age",
+    "name": "Bronze Age",
+    "era": "3300-1200 BCE",
+    "blurb": "Palaces, ritual metalwork, river cities, trade routes, and gods carved into durable things."
+  },
+  {
+    "id": "classical-antiquity",
+    "name": "Classical Antiquity",
+    "era": "8th century BCE-5th century CE",
+    "blurb": "City-states, empires, theaters, temples, philosophers, sea roads, and public omens."
+  },
+  {
+    "id": "medieval-era",
+    "name": "Medieval Era",
+    "era": "5th-15th century",
+    "blurb": "Monasteries, fortresses, pilgrim roads, manuscript margins, relics, and dangerous forests."
+  },
+  {
+    "id": "renaissance",
+    "name": "Renaissance",
+    "era": "14th-17th century",
+    "blurb": "Workshops, anatomy studies, merchant patrons, revived antiquity, hidden symbols, and city intrigue."
+  },
+  {
+    "id": "age-of-sail",
+    "name": "Age of Sail",
+    "era": "16th-19th century",
+    "blurb": "Storm maps, harbor taverns, long voyages, sea monsters, trade winds, and moral compromise."
+  },
+  {
+    "id": "industrial-era",
+    "name": "Industrial Era",
+    "era": "18th-19th century",
+    "blurb": "Factories, soot, railways, gaslight, machines, labor unrest, and gods meeting engines."
+  },
+  {
+    "id": "jazz-age",
+    "name": "Jazz Age",
+    "era": "1920s",
+    "blurb": "Nightclubs, speed, artifice, debt, secret rooms, new money, and ancient appetites in modern clothes."
+  },
+  {
+    "id": "cold-war",
+    "name": "Cold War",
+    "era": "1947-1991",
+    "blurb": "Espionage, fallout shelters, broadcast signals, space races, proxy conflicts, and coded prophecy."
+  },
+  {
+    "id": "eighties-retrofuturism",
+    "name": "1980s Retrofuturism",
+    "era": "Invented aesthetic era",
+    "blurb": "Chrome sunsets, arcade prophecy, cassette spells, neon grids, and futures that never arrived."
+  },
+  {
+    "id": "modern-diaspora",
+    "name": "Modern Diaspora",
+    "era": "Contemporary",
+    "blurb": "Migration, remixed ritual, apartment altars, global cities, inherited stories, and split belonging."
+  },
+  {
+    "id": "near-future",
+    "name": "Near Future",
+    "era": "Speculative",
+    "blurb": "Climate pressure, corporate cities, wearable shrines, data ghosts, and fragile public myths."
+  },
+  {
+    "id": "distant-future",
+    "name": "Distant Future",
+    "era": "Speculative",
+    "blurb": "Star archives, orbital temples, post-human lineages, rebuilt languages, and myth as navigation."
+  },
+  {
+    "id": "post-collapse",
+    "name": "Post-Collapse",
+    "era": "Invented future",
+    "blurb": "Salvaged cities, oral maps, ritualized repair, forgotten technologies, and gods in ruins."
+  },
+  {
+    "id": "dreamtime-city",
+    "name": "Dreamtime City",
+    "era": "Invented mythic",
+    "blurb": "A metropolis where ancestral time overlays train platforms, towers, rivers, and memory."
+  },
+  {
+    "id": "underworld-bureaucracy",
+    "name": "Underworld Bureaucracy",
+    "era": "Invented mythic",
+    "blurb": "Queues, seals, clerks, ferries, ledgers, and divine paperwork in the kingdom of the dead."
+  },
+  {
+    "id": "solarpunk-antiquity",
+    "name": "Solarpunk Antiquity",
+    "era": "Invented hybrid",
+    "blurb": "Sunlit temples, public gardens, communal craft, old gods, and ecological civic rituals."
+  },
+  {
+    "id": "lunar-empire",
+    "name": "Lunar Empire",
+    "era": "Invented cosmic",
+    "blurb": "Moon courts, silver law, tide calendars, glass roads, and monarchs who answer to eclipses."
+  },
+  {
+    "id": "mycelial-middle-ages",
+    "name": "Mycelial Middle Ages",
+    "era": "Invented organic",
+    "blurb": "Forest kingdoms, fungal messengers, oath-bound spores, living manuscripts, and damp miracles."
+  },
+  {
+    "id": "oceanic-renaissance",
+    "name": "Oceanic Renaissance",
+    "era": "Invented aquatic",
+    "blurb": "Coral academies, pearl observatories, tidal politics, underwater frescoes, and patron spirits."
+  },
+  {
+    "id": "desert-radio-age",
+    "name": "Desert Radio Age",
+    "era": "Invented modern",
+    "blurb": "Shortwave shrines, mirage broadcasts, border towns, solar batteries, and voices in static."
+  },
+  {
+    "id": "clockwork-baroque",
+    "name": "Clockwork Baroque",
+    "era": "Invented ornate",
+    "blurb": "Gilded mechanisms, court masques, automata saints, lacquered secrets, and divine timing."
+  },
+  {
+    "id": "silk-road-noir",
+    "name": "Silk Road Noir",
+    "era": "Invented historical",
+    "blurb": "Caravan cities, smoke-lit inns, stolen relics, coded textiles, and gods in disguise."
+  },
+  {
+    "id": "garden-after-time",
+    "name": "Garden After Time",
+    "era": "Invented post-human",
+    "blurb": "Overgrown observatories, patient machines, seed libraries, and rituals no one remembers inventing."
+  },
+  {
+    "id": "archive-of-first-dawn",
+    "name": "Archive of First Dawn",
+    "era": "Invented mythic origin",
+    "blurb": "The first morning preserved as records, breath, dew, law, and a dangerous source code."
+  },
+  {
+    "id": "city-of-last-festivals",
+    "name": "City of Last Festivals",
+    "era": "Invented threshold",
+    "blurb": "A place celebrating every ending with masks, fireworks, debts, confessions, and final songs."
+  },
+  {
+    "id": "neolithic-dawn",
+    "name": "Neolithic Dawn",
+    "era": "Historical deep time",
+    "blurb": "First fields, permanent hearths, stone circles, seed rituals, domesticated animals, and uncertain gods."
+  },
+  {
+    "id": "axial-age",
+    "name": "Axial Age",
+    "era": "8th-3rd century BCE",
+    "blurb": "Philosophers, prophets, empire roads, reforming rituals, and old gods questioned in public."
+  },
+  {
+    "id": "viking-age",
+    "name": "Viking Age",
+    "era": "8th-11th century",
+    "blurb": "Longships, trading towns, raids, sagas, winter halls, oath rings, and horizon hunger."
+  },
+  {
+    "id": "heian-court",
+    "name": "Heian Court",
+    "era": "794-1185",
+    "blurb": "Perfumed letters, moonlit screens, court rank, hidden spirits, poetry contests, and haunted elegance."
+  },
+  {
+    "id": "silk-road-zenith",
+    "name": "Silk Road Zenith",
+    "era": "Invented historical",
+    "blurb": "Caravanserais, translators, border gods, spice ledgers, desert monasteries, and rumors crossing empires."
+  },
+  {
+    "id": "black-atlantic-modernity",
+    "name": "Black Atlantic Modernity",
+    "era": "Modern historical",
+    "blurb": "Ports, forced crossings, survival songs, coded worship, print shops, rebellions, and remade pantheons."
+  },
+  {
+    "id": "post-internet-myth",
+    "name": "Post-Internet Myth",
+    "era": "Contemporary invented",
+    "blurb": "Memes, feeds, surveillance, avatar shrines, viral omens, and gods hiding in recommendation loops."
+  },
+  {
+    "id": "space-colony-baroque",
+    "name": "Space Colony Baroque",
+    "era": "Speculative ornate",
+    "blurb": "Orbital chapels, gilded airlocks, dynastic habitats, artificial gravity, and saints of life support."
+  },
+  {
+    "id": "quantum-bronze-age",
+    "name": "Quantum Bronze Age",
+    "era": "Invented hybrid",
+    "blurb": "Palace archives, uncertain timelines, probabilistic omens, bronze instruments, and gods split across outcomes."
+  },
+  {
+    "id": "last-ice-memory",
+    "name": "Last Ice Memory",
+    "era": "Prehistoric speculative",
+    "blurb": "Glacier edges, mammoth paths, cave pigments, migrating fires, and myths older than maps."
+  }
+]

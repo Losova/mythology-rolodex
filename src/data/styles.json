@@ -1,0 +1,177 @@
+[
+  {
+    "id": "tomb-relief",
+    "name": "Tomb Relief Carving",
+    "blurb": "Profile figures, formal registers, incised gold lines, ritual stillness, and stone memory."
+  },
+  {
+    "id": "art-deco",
+    "name": "Art Deco",
+    "blurb": "Geometric luxury, stepped forms, metallic contrast, sleek symmetry, and ceremonial glamour."
+  },
+  {
+    "id": "ukiyo-e",
+    "name": "Ukiyo-e Woodblock Print",
+    "blurb": "Flat color, elegant contour, dramatic cropping, patterned water, and stylized movement."
+  },
+  {
+    "id": "stained-glass",
+    "name": "Stained Glass Illumination",
+    "blurb": "Lead outlines, jewel colors, radiant panels, sacred framing, and light as narration."
+  },
+  {
+    "id": "disney-renaissance",
+    "name": "Disney Renaissance Fluid Animation",
+    "blurb": "Expressive silhouettes, sweeping motion, musical staging, painterly backgrounds, and emotional clarity."
+  },
+  {
+    "id": "samurai-jack",
+    "name": "Samurai Jack Angularity",
+    "blurb": "Sharp shapes, graphic staging, negative space, cinematic pauses, and bold silhouette design."
+  },
+  {
+    "id": "psychedelic-poster",
+    "name": "Psychedelic Poster Art",
+    "blurb": "Liquid typography, saturated contrast, optical patterns, ecstatic rhythm, and visionary color."
+  },
+  {
+    "id": "cyberpunk-neon",
+    "name": "Cyberpunk Neon",
+    "blurb": "Wet pavement, luminous signage, dense cities, hacked sacred symbols, and electric shadows."
+  },
+  {
+    "id": "afrofuturist-collage",
+    "name": "Afrofuturist Collage",
+    "blurb": "Ancestral symbols, speculative technology, layered textiles, star maps, and royal circuitry."
+  },
+  {
+    "id": "bauhaus-theater",
+    "name": "Bauhaus Theater",
+    "blurb": "Abstract costumes, primary geometry, staged bodies, disciplined grids, and playful mechanics."
+  },
+  {
+    "id": "illuminated-manuscript",
+    "name": "Illuminated Manuscript",
+    "blurb": "Gold leaf, marginalia, botanical borders, miniature drama, and sacred handwritten density."
+  },
+  {
+    "id": "brutalist-poster",
+    "name": "Brutalist Poster",
+    "blurb": "Heavy type, raw blocks, exposed structure, severe contrast, and monumental pressure."
+  },
+  {
+    "id": "watercolor-naturalist",
+    "name": "Watercolor Naturalist",
+    "blurb": "Field-study softness, transparent washes, botanical details, handwritten labels, and quiet observation."
+  },
+  {
+    "id": "claymation",
+    "name": "Claymation Miniature",
+    "blurb": "Handmade texture, fingerprints, tiny sets, tactile lighting, and charming unease."
+  },
+  {
+    "id": "silent-film",
+    "name": "Silent Film Expressionism",
+    "blurb": "High contrast shadows, title-card drama, theatrical gesture, and warped architecture."
+  },
+  {
+    "id": "soviet-mosaic",
+    "name": "Soviet Mosaic",
+    "blurb": "Heroic diagonals, stone tesserae, public scale, symbolic labor, and monumental color."
+  },
+  {
+    "id": "manga-ink",
+    "name": "Manga Ink Splash",
+    "blurb": "Speed lines, expressive panels, ink bursts, dramatic closeups, and kinetic myth."
+  },
+  {
+    "id": "baroque-chiaroscuro",
+    "name": "Baroque Chiaroscuro",
+    "blurb": "Deep shadow, theatrical light, tense gestures, rich fabric, and spiritual intensity."
+  },
+  {
+    "id": "textile-pattern",
+    "name": "Textile Pattern Language",
+    "blurb": "Repeating motifs, woven logic, symbolic borders, tactile color, and story in pattern."
+  },
+  {
+    "id": "low-poly",
+    "name": "Low Poly Mythic Game Art",
+    "blurb": "Faceted forms, bold color planes, readable icons, and compact fantasy worldbuilding."
+  },
+  {
+    "id": "vaporwave-altar",
+    "name": "Vaporwave Altar",
+    "blurb": "Glitched statuary, pastel chrome, obsolete interfaces, palm silhouettes, and ironic reverence."
+  },
+  {
+    "id": "ink-wash",
+    "name": "Ink Wash Scroll",
+    "blurb": "Economical brushwork, mist, asymmetry, empty space, and landscape as spiritual force."
+  },
+  {
+    "id": "comic-noir",
+    "name": "Comic Noir",
+    "blurb": "Hard shadows, rain, speech balloons, moral fog, and dramatic panel reveals."
+  },
+  {
+    "id": "bioluminescent-point-cloud",
+    "name": "Bioluminescent Point Cloud",
+    "blurb": "Floating particles, teal constellations, scanned silhouettes, and living light in darkness."
+  },
+  {
+    "id": "paper-theater",
+    "name": "Paper Theater Diorama",
+    "blurb": "Layered cutouts, shadow-box depth, painted flats, visible edges, and handcrafted stage magic."
+  },
+  {
+    "id": "sumi-e",
+    "name": "Sumi-e Ink Painting",
+    "blurb": "Sparse brushwork, disciplined gesture, mist, negative space, and force held in restraint."
+  },
+  {
+    "id": "byzantine-icon",
+    "name": "Byzantine Icon",
+    "blurb": "Frontal stillness, gold fields, symbolic scale, luminous eyes, and devotional geometry."
+  },
+  {
+    "id": "mola-textile",
+    "name": "Mola Textile Layers",
+    "blurb": "Cut fabric strata, bold silhouettes, nested contour, saturated cloth, and story through applique."
+  },
+  {
+    "id": "haida-formline",
+    "name": "Haida Formline",
+    "blurb": "Ovoid shapes, flowing black-red structure, compressed figures, and transformational symmetry."
+  },
+  {
+    "id": "memphis-design",
+    "name": "Memphis Design",
+    "blurb": "Playful geometry, bright contrast, terrazzo marks, synthetic surfaces, and deliberate visual mischief."
+  },
+  {
+    "id": "constructivist-poster",
+    "name": "Constructivist Poster",
+    "blurb": "Diagonal force, photomontage, urgent type, red-black contrast, and revolutionary composition."
+  },
+  {
+    "id": "risograph-zine",
+    "name": "Risograph Zine",
+    "blurb": "Misregistered inks, grainy fields, handmade layouts, limited colors, and underground immediacy."
+  },
+  {
+    "id": "glitch-art",
+    "name": "Glitch Art",
+    "blurb": "Broken signals, compression scars, color channel drift, corrupted icons, and unstable memory."
+  },
+  {
+    "id": "shadow-puppet",
+    "name": "Shadow Puppet Theater",
+    "blurb": "Backlit silhouettes, jointed limbs, ornate cutouts, screen depth, and ceremonial narration."
+  },
+  {
+    "id": "generative-plotter",
+    "name": "Generative Plotter Linework",
+    "blurb": "Algorithmic curves, pen trails, calculated imperfections, dense paths, and procedural ornament."
+  }
+]

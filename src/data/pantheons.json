@@ -1,0 +1,212 @@
+[
+  {
+    "id": "yoruba",
+    "name": "Yoruba",
+    "region": "West Africa",
+    "shortNote": "A living religious and mythic tradition centered on orisha, ritual, divination, and forces of nature."
+  },
+  {
+    "id": "egyptian",
+    "name": "Egyptian",
+    "region": "Nile Valley",
+    "shortNote": "A cosmology of divine families, funerary journeys, solar cycles, and the balance of maat."
+  },
+  {
+    "id": "shinto",
+    "name": "Shinto",
+    "region": "Japan",
+    "shortNote": "A tradition of kami, sacred places, ritual purity, and the living presence of natural forces."
+  },
+  {
+    "id": "norse",
+    "name": "Norse",
+    "region": "Northern Europe",
+    "shortNote": "A world tree cosmology of gods, giants, fate, battle, craft, and the coming of Ragnarok."
+  },
+  {
+    "id": "greek",
+    "name": "Greek",
+    "region": "Mediterranean",
+    "shortNote": "A mythic system of Olympians, heroes, monsters, city cults, prophecy, and tragic reversals."
+  },
+  {
+    "id": "roman",
+    "name": "Roman",
+    "region": "Mediterranean",
+    "shortNote": "A civic pantheon of household spirits, state ritual, empire, omens, and syncretic gods."
+  },
+  {
+    "id": "hindu",
+    "name": "Hindu",
+    "region": "South Asia",
+    "shortNote": "A vast sacred landscape of devas, avatars, epics, cosmic cycles, devotion, and transformation."
+  },
+  {
+    "id": "aztec",
+    "name": "Aztec",
+    "region": "Mesoamerica",
+    "shortNote": "A layered sacred order of sun, rain, sacrifice, calendars, feathered serpents, and living earth."
+  },
+  {
+    "id": "maya",
+    "name": "Maya",
+    "region": "Mesoamerica",
+    "shortNote": "A tradition of hero twins, maize, underworld trials, celestial cycles, and sacred kingship."
+  },
+  {
+    "id": "inuit",
+    "name": "Inuit",
+    "region": "Arctic",
+    "shortNote": "A northern mythic world of sea spirits, animal persons, shamans, weather, hunger, and respect."
+  },
+  {
+    "id": "akan",
+    "name": "Akan",
+    "region": "West Africa",
+    "shortNote": "A tradition rich with trickster tales, sky gods, spider wisdom, proverbs, and social memory."
+  },
+  {
+    "id": "celtic",
+    "name": "Celtic",
+    "region": "Western Europe",
+    "shortNote": "A mythic field of sovereignty, otherworld islands, warriors, poets, shapeshifting, and omen birds."
+  },
+  {
+    "id": "slavic",
+    "name": "Slavic",
+    "region": "Eastern Europe",
+    "shortNote": "A folklore-rich tradition of forest powers, storm gods, household spirits, witches, and liminal places."
+  },
+  {
+    "id": "chinese",
+    "name": "Chinese",
+    "region": "East Asia",
+    "shortNote": "A broad sacred universe of immortals, dragons, ancestors, celestial bureaucracy, and heroic legends."
+  },
+  {
+    "id": "mesopotamian",
+    "name": "Mesopotamian",
+    "region": "Southwest Asia",
+    "shortNote": "A temple-centered cosmos of city gods, flood stories, underworld queens, and kings seeking meaning."
+  },
+  {
+    "id": "persian",
+    "name": "Persian",
+    "region": "Iranian Plateau",
+    "shortNote": "A mythic and epic world of cosmic struggle, royal glory, demons, heroes, and fire-lit judgment."
+  },
+  {
+    "id": "polynesian",
+    "name": "Polynesian",
+    "region": "Pacific Islands",
+    "shortNote": "A seafaring mythic network of creators, tricksters, voyagers, islands, stars, and ancestral power."
+  },
+  {
+    "id": "aboriginal-australian",
+    "name": "Aboriginal Australian",
+    "region": "Australia",
+    "shortNote": "A deep-time network of ancestral beings, songlines, landforms, law, memory, and country."
+  },
+  {
+    "id": "haida",
+    "name": "Haida",
+    "region": "Pacific Northwest",
+    "shortNote": "A coastal tradition of Raven, sea powers, carved linework, clan memory, and transformation."
+  },
+  {
+    "id": "mapuche",
+    "name": "Mapuche",
+    "region": "South America",
+    "shortNote": "A living worldview of spirits, sacred landscapes, healers, water, volcanoes, and balance."
+  },
+  {
+    "id": "sumerian",
+    "name": "Sumerian",
+    "region": "Mesopotamia",
+    "shortNote": "An early urban sacred world of temple gods, cosmic decrees, reeds, rivers, and underworld descent."
+  },
+  {
+    "id": "finnish",
+    "name": "Finnish",
+    "region": "Northern Europe",
+    "shortNote": "A song-driven mythic tradition of smiths, forest spirits, magic words, and impossible quests."
+  },
+  {
+    "id": "tibetan",
+    "name": "Tibetan",
+    "region": "Himalayas",
+    "shortNote": "A sacred landscape of mountain deities, protectors, ritual visions, demons, and transformation."
+  },
+  {
+    "id": "irish",
+    "name": "Irish",
+    "region": "Ireland",
+    "shortNote": "A mythic cycle of Tuatha De Danann, heroes, geasa, sovereignty, cattle raids, and the sidhe."
+  },
+  {
+    "id": "balinese",
+    "name": "Balinese",
+    "region": "Indonesia",
+    "shortNote": "A ritual world of gods, ancestors, masked drama, temple offerings, demons, and cosmic balance."
+  },
+  {
+    "id": "zoroastrian",
+    "name": "Zoroastrian",
+    "region": "Iranian Plateau",
+    "shortNote": "A moral cosmos of truth, falsehood, fire, judgment, wise divinity, and destructive opposition."
+  },
+  {
+    "id": "korean",
+    "name": "Korean",
+    "region": "Korean Peninsula",
+    "shortNote": "A shamanic and royal mythic field of mountain spirits, founding ancestors, household rites, and dragons."
+  },
+  {
+    "id": "vietnamese",
+    "name": "Vietnamese",
+    "region": "Southeast Asia",
+    "shortNote": "A layered tradition of dragon ancestry, mother goddesses, heroic spirits, village cults, and water memory."
+  },
+  {
+    "id": "mongolian-tengri",
+    "name": "Mongolian Tengri",
+    "region": "Central Asia",
+    "shortNote": "A sky-centered worldview of blue heaven, ancestral power, horses, mountains, and shamanic mediation."
+  },
+  {
+    "id": "canaanite",
+    "name": "Canaanite",
+    "region": "Levant",
+    "shortNote": "A storm, sea, fertility, and kingship pantheon preserved through fragmentary ancient sources."
+  },
+  {
+    "id": "etruscan",
+    "name": "Etruscan",
+    "region": "Italian Peninsula",
+    "shortNote": "A divinatory tradition of lightning, liver omens, underworld powers, and gods later entangled with Rome."
+  },
+  {
+    "id": "basque",
+    "name": "Basque",
+    "region": "Western Pyrenees",
+    "shortNote": "A mountain and cave folklore of Mari, storms, lamias, ancestral places, and old household protections."
+  },
+  {
+    "id": "lakota",
+    "name": "Lakota",
+    "region": "North America",
+    "shortNote": "A sacred worldview of buffalo, pipe teachings, star knowledge, vision, kinship, and ceremonial renewal."
+  },
+  {
+    "id": "taino",
+    "name": "Taino",
+    "region": "Caribbean",
+    "shortNote": "A Caribbean tradition of zemi spirits, caves, cassava, storms, ancestors, and island creation."
+  },
+  {
+    "id": "minoan",
+    "name": "Minoan",
+    "region": "Aegean",
+    "shortNote": "A fragmentary Bronze Age sacred world of palaces, bulls, mountains, snakes, seas, and ritual processions."
+  }
+]
