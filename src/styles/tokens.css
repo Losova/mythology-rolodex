@@ -1,0 +1,80 @@
+:root {
+  color-scheme: dark;
+  --obsidian: #0b0e14;
+  --obsidian-deep: #07090e;
+  --lapis: #1b2a4a;
+  --lapis-deep: #111d34;
+  --papyrus: #c9a24b;
+  --papyrus-dim: rgba(201, 162, 75, 0.42);
+  --teal: #3fe0c5;
+  --teal-soft: rgba(63, 224, 197, 0.2);
+  --ochre: #b5562b;
+  --bone: #ede6d6;
+  --bone-muted: #bdb7aa;
+
+  --font-display: Cambria, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-body: "Avenir Next", Avenir, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  font-family: var(--font-body);
+  background: var(--obsidian);
+  color: var(--bone);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--obsidian);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  background: var(--obsidian);
+}
+
+body:has(.admin-shell) {
+  background: #f4f5f7;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
